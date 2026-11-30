@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="Bienvenue à l'Université Académique Sterling">
+<title>Université Académique Sterling</title>
+<link rel="stylesheet" href="Styles.css"/>
+</head>
+<body>
+<header>
+<div class="LGS"> 
+<img src="lgs.JPG" alt="Logo du site"/>
+</div>
+<h1>Université Académique Sterling</h1>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+<nav>
+<ul>
+<li><a href="accueil.html">Accueil</a></li>
+<li><a href="a propos.html">A propos</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="galerie.html">Galerie</a></li>
+</ul>
+</nav>
+<div class="vide"></div>
+</header>
+<main>
+<section>
+<h1>Contact & Formulaire d'Admission</h1>
+        <p>Prenez contact avec notre secrétariat ou soumettez dès maintenant votre demande d'admission pour l'année académique en cours.</p>
+
+        <div class="contact_univ">
+            <section class="contact-info">
+                <h3>Informations Pratiques</h3>
+                <p><strong>Adresse principale :</strong> 12 Avenue des Facultés, Campus Principal, Marseilles, Paris</p>
+                <p><strong>Téléphone secrétariat :</strong> +33 5 86 04 50 67 / 5 89 43 00 91</p>
+                <p><strong>Email officiel :</strong> admission@universitsterling.edu</p>
+                <p><strong>Heures d'ouverture :</strong> Lundi au Vendredi : 8h00 - 17h00 / Samedi : 9h00 - 13h00</p>
+                <h3>Accès aux Campus & Services</h3>
+                <p>Nos bureaux administratifs restent à votre entière disposition pour toute information relative aux bourses d'études, </br>
+				aux équivalences de diplômes et aux inscriptions pour les cours de natation, de musique et de sport.</p>
+            </section>
+            <section class="contact-form">
+                <h3>Formulaire d'Admission en Ligne</h3>
+                <form action="#" method="POST">
+                    
+                    <div class="formulaire">
+                        <label for="nom">Nom :</label>
+                        <input type="text" id="nom" name="nom" placeholder="Entrez votre nom" required>
+                    </div>
+
+                    <div class="formulaire">
+                        <label for="prenom">Prénom :</label>
+                        <input type="text" id="prenom" name="prenom" placeholder="Entrez votre prénom" required>
+                    </div>
+
+                    <div class="formulaire">
+                        <label for="email">Adresse Email :</label>
+                        <input type="email" id="email" name="email" placeholder="exemple@domaine.com" required>
+                    </div>
+
+                    <div class="formulaire">
+                        <label for="tel">Numéro de Téléphone :</label>
+                        <input type="tel" id="tel" name="tel" placeholder="+57 8 92 34 67 28" required>
+                    </div>
+
+                    <div class="formulaire">
+                        <label for="programme">Programme / Activité Souhaité :</label>
+                        <select id="programme" name="programme" required>
+                            <option value="">-- Sélectionnez un choix --</option>
+                            <option value="informatique">Génie Informatique & Logiciel</option>
+                            <option value="economie">Sciences Économiques & Gestion</option>
+                            <option value="sante">Sciences de la Santé</option>
+                            <option value="natation">Cours de Natation</option>
+                            <option value="musique">Musique & Solfège</option>
+                            <option value="sport">Abonnement Complexe Sportif</option>
+                        </select>
+                    </div>
+
+                    <div class="formulaire">
+                        <label for="message">Message ou Motivation :</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Écrivez votre message ou vos questions ici..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Soumettre ma Demande</button>
+
+                </form>
+            </section>
+
+        </div>
+    </main>
+        </section>
+    </main>
+<footer>
+ <div><p>&copy; 2026 Université Académique Sterling - Tous droits reservés. </p></div> 
+</footer>
+</div>
+</body>
+</html>

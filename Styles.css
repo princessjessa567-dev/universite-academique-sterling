@@ -1,0 +1,894 @@
+/* --- ESTIL KONPLÈ PAJ DAKÈY (UNIVERSITÉ ACADÉMIQUE STERLING) --- */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f4f7fb;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #003366;
+    color: #ffffff;
+    padding: 14px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    border-bottom: 4px solid #c5a059;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.LGS img {
+    height: 48px;
+    width: auto;
+    border-radius: 6px;
+    display: block;
+}
+
+header h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.35rem;
+    margin: 0;
+    color: #ffffff;
+    letter-spacing: 0.8px;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 22px;
+    margin: 0;
+    padding: 0;
+}
+
+header nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.92rem;
+    transition: color 0.25s ease;
+}
+
+header nav a:hover {
+    color: #c5a059;
+}
+
+/* Bannè Hero */
+.hero {
+    max-width: 1120px;
+    margin: 38px auto 26px auto;
+    padding: 46px 32px;
+    color: #ffffff;
+    border-radius: 14px;
+    border-bottom: 5px solid #c5a059;
+    box-shadow: 0 12px 28px rgba(0, 51, 102, 0.16);
+    text-align: center;
+}
+
+.hero h3 {
+    color: #c5a059;
+    font-size: 0.88rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0 0 12px 0;
+}
+
+.hero h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.3rem;
+    font-weight: 700;
+    line-height: 1.25;
+    margin: 0 0 16px 0;
+    color: #ffffff;
+}
+
+.hero p {
+    max-width: 740px;
+    margin: 0 auto;
+    font-size: 1rem;
+    color: #e2e8f0;
+}
+
+/* Seksyon 3 Imaj */
+.hero-images-section {
+    display: flex;
+    gap: 20px;
+    max-width: 1220px;
+    margin: 28px auto 44px auto;
+    padding: 0 20px;
+    height: 550px;
+}
+
+.main-image-container {
+    flex: 2.4;
+    height: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    border-bottom: 4px solid #c5a059;
+    box-shadow: 0 8px 20px rgba(0, 51, 102, 0.12);
+}
+
+.main-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.45s ease;
+}
+
+.side-images-container {
+    flex: 1;
+    height: 100%;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 20px;
+}
+
+.side-image-box {
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    border-bottom: 3px solid #c5a059;
+    box-shadow: 0 8px 20px rgba(0, 51, 102, 0.12);
+}
+
+.side-image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.45s ease;
+}
+
+.main-image-container:hover img,
+.side-image-box:hover img {
+    transform: scale(1.04);
+}
+
+/* Seksyon Temwanyaj */
+.temoignage {
+    max-width: 1220px;
+    margin: 40px auto;
+    padding: 46px 24px;
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(0, 51, 102, 0.07);
+    text-align: center;
+}
+
+.temoignage h2 {
+    font-family: 'Cinzel', serif;
+    color: #003366;
+    font-size: 1.95rem;
+    margin: 0 0 10px 0;
+}
+
+.temoignage .subtitle {
+    color: #555555;
+    max-width: 720px;
+    margin: 0 auto 32px auto;
+}
+
+.temoignage-etudiants {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 24px;
+}
+
+.temoignage-info,
+.temoignage-eco,
+.temoignage-sante {
+    background-color: #f8fafc;
+    padding: 28px 24px;
+    border-radius: 10px;
+    border-top: 4px solid #003366;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    text-align: left;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.temoignage-info:hover,
+.temoignage-eco:hover,
+.temoignage-sante:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(0, 51, 102, 0.12);
+}
+
+.temoignage .comment {
+    font-style: italic;
+    color: #334155;
+    margin: 0 0 18px 0;
+}
+
+.temoignage h4 {
+    color: #003366;
+    margin: 0 0 4px 0;
+    font-size: 1.05rem;
+}
+
+.temoignage .role {
+    font-size: 0.85rem;
+    color: #64748b;
+    font-weight: 600;
+}
+
+/* Seksyon Ajanda */
+.agenda {
+    max-width: 1220px;
+    margin: 40px auto 50px auto;
+    padding: 46px 24px;
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(0, 51, 102, 0.07);
+    text-align: center;
+}
+
+.agenda h2 {
+    font-family: 'Cinzel', serif;
+    color: #003366;
+    font-size: 1.95rem;
+    margin: 0 0 10px 0;
+}
+
+.agenda .subtitle {
+    color: #555555;
+    max-width: 720px;
+    margin: 0 auto 32px auto;
+}
+
+.agenda-grille {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 24px;
+}
+
+.agenda-card {
+    display: flex;
+    align-items: center;
+    background-color: #f8fafc;
+    border-radius: 10px;
+    padding: 20px;
+    border-left: 5px solid #c5a059;
+    box-shadow: 0 4px 12px rgba(0, 51, 102, 0.07);
+    text-align: left;
+    transition: transform 0.25s ease;
+}
+
+.agenda-card:hover {
+    transform: translateY(-4px);
+}
+
+.date-badge {
+    background-color: #003366;
+    color: #ffffff;
+    padding: 12px 14px;
+    border-radius: 8px;
+    text-align: center;
+    margin-right: 18px;
+    min-width: 68px;
+}
+
+.date-badge .day {
+    display: block;
+    font-size: 1.45rem;
+    font-weight: 700;
+}
+
+.date-badge .month {
+    display: block;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: #c5a059;
+    font-weight: 700;
+}
+
+.agenda-content h3 {
+    color: #003366;
+    margin: 0 0 6px 0;
+    font-size: 1.1rem;
+}
+
+.agenda-content p {
+    margin: 0 0 8px 0;
+    font-size: 0.92rem;
+    color: #475569;
+}
+
+.agenda-content .time {
+    font-size: 0.82rem;
+    color: #003366;
+    font-weight: 600;
+}
+
+/* Footer */
+footer {
+    background-color: #003366;
+    color: #ffffff;
+    text-align: center;
+    padding: 22px 16px;
+    border-top: 4px solid #c5a059;
+    font-size: 0.92rem;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Responsive (Tablèt ak Telefòn) */
+@media (max-width: 900px) {
+    header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-images-section {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .main-image-container {
+        height: 320px;
+    }
+
+    .side-images-container {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto;
+        height: 200px;
+    }
+}
+
+@media (max-width: 600px) {
+    header nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        margin: 24px 15px;
+        padding: 32px 20px;
+    }
+
+    .hero h1 {
+        font-size: 1.65rem;
+    }
+
+    .side-images-container {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+
+    .side-image-box {
+        height: 190px;
+    }
+}
+
+/* --- ESTIL PAJ À PROPOS (HISTOIRE, MISSION & ÉQUIPE) --- */
+
+main > section:first-of-type {
+    max-width: 1100px;
+    margin: 35px auto 60px auto;
+    padding: 40px 35px;
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0, 51, 102, 0.08);
+    font-family: 'Montserrat', sans-serif;
+    color: #1e293b;
+}
+
+/* Tit prensipal paj la ("A propos") */
+main > section:first-of-type > h2:first-of-type {
+    font-family: 'Cinzel', serif;
+    color: #003366;
+    font-size: 2.2rem;
+    text-align: center;
+    margin: 0 0 25px 0;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #c5a059;
+}
+
+/* Imaj prensipal la (anpeche l debòde sou ekran an) */
+.Image-principale {
+    width: 100%;
+    max-width: 100%;
+    height: 380px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    border-bottom: 4px solid #c5a059;
+    box-shadow: 0 8px 20px rgba(0, 51, 102, 0.12);
+    display: block;
+    margin: 0 auto 35px auto;
+}
+
+/* Gwo bann tit seksyon yo (L'Histoire, Mission, L'Equipe) */
+main > section:first-of-type h2:not(:first-of-type) {
+    font-family: 'Cinzel', serif;
+    background: linear-gradient(135deg, #003366 0%, #004c99 100%);
+    color: #ffffff;
+    font-size: 1.55rem;
+    text-align: center;
+    padding: 18px 22px;
+    margin: 45px 0 25px 0;
+    border-radius: 10px;
+    border-left: 6px solid #c5a059;
+    box-shadow: 0 4px 12px rgba(0, 51, 102, 0.14);
+}
+
+/* Sou-tit yo (I. Origines, II. L'Ère, III. Modernisation, elatriye) */
+main > section:first-of-type h3 {
+    font-family: 'Cinzel', serif;
+    color: #003366;
+    font-size: 1.2rem;
+    margin: 28px 0 10px 0;
+    padding-left: 14px;
+    border-left: 4px solid #c5a059;
+}
+
+/* Paragraf kontni yo */
+#Origines,
+#Ere,
+#Modernisation,
+#Identite,
+#Heritage,
+#Mission,
+#Pillier,
+#Formation,
+#Engagement,
+#Vision,
+#Haute,
+#Faculte,
+#Direction,
+#Services {
+    background-color: #f8fafc;
+    padding: 20px 24px;
+    margin: 0 0 18px 0;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    color: #1e293b;
+    font-size: 0.96rem;
+    line-height: 1.75;
+    text-align: left;
+}
+
+/* Mots soulignés (<u>) anndan blòk yo */
+main > section:first-of-type u {
+    text-decoration: none;
+    color: #003366;
+    font-weight: 700;
+}
+
+/* Ajisteman sou ti ekran (telefòn) */
+@media (max-width: 768px) {
+    main > section:first-of-type {
+        margin: 20px 12px;
+        padding: 24px 18px;
+    }
+
+    .Image-principale {
+        height: 230px;
+    }
+
+    main > section:first-of-type h2:not(:first-of-type) {
+        font-size: 1.25rem;
+        padding: 14px 16px;
+    }
+
+    #Origines, #Ere, #Modernisation, #Identite, #Heritage,
+    #Mission, #Pillier, #Formation, #Engagement, #Vision,
+    #Haute, #Faculte, #Direction, #Services {
+        padding: 16px;
+        font-size: 0.92rem;
+    }
+}/* --- ESTIL PAJ À PROPOS (HISTOIRE, MISSION & ÉQUIPE) --- */
+
+main > section:first-of-type {
+    max-width: 1100px;
+    margin: 35px auto 60px auto;
+    padding: 40px 35px;
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0, 51, 102, 0.08);
+    font-family: 'Montserrat', sans-serif;
+    color: #1e293b;
+}
+
+/* Tit prensipal paj la ("A propos") */
+main > section:first-of-type > h2:first-of-type {
+    font-family: 'Cinzel', serif;
+    color: #003366;
+    font-size: 2.2rem;
+    text-align: center;
+    margin: 0 0 25px 0;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #c5a059;
+}
+
+/* Imaj prensipal la : pwopòsyon natirèl ak limit modere */
+.Image-principale {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 500px;
+    object-fit: contain;
+    margin: 0 auto 35px auto;
+    border-radius: 12px;
+    border-bottom: 4px solid #c5a059;
+    box-shadow: 0 8px 20px rgba(0, 51, 102, 0.12);
+}
+
+/* Gwo bann tit seksyon yo (L'Histoire, Mission, L'Equipe) */
+main > section:first-of-type h2:not(:first-of-type) {
+    font-family: 'Cinzel', serif;
+    background: linear-gradient(135deg, #003366 0%, #004c99 100%);
+    color: #ffffff;
+    font-size: 1.55rem;
+    text-align: center;
+    padding: 18px 22px;
+    margin: 45px 0 25px 0;
+    border-radius: 10px;
+    border-left: 6px solid #c5a059;
+    box-shadow: 0 4px 12px rgba(0, 51, 102, 0.14);
+}
+
+/* Sou-tit yo (I. Origines, II. L'Ère, III. Modernisation, elatriye) */
+main > section:first-of-type h3 {
+    font-family: 'Cinzel', serif;
+    color: #003366;
+    font-size: 1.2rem;
+    margin: 28px 0 10px 0;
+    padding-left: 14px;
+    border-left: 4px solid #c5a059;
+}
+
+/* Paragraf kontni yo */
+#Origines,
+#Ere,
+#Modernisation,
+#Identite,
+#Heritage,
+#Mission,
+#Pillier,
+#Formation,
+#Engagement,
+#Vision,
+#Haute,
+#Faculte,
+#Direction,
+#Services {
+    background-color: #f8fafc;
+    padding: 20px 24px;
+    margin: 0 0 18px 0;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    color: #1e293b;
+    font-size: 0.96rem;
+    line-height: 1.75;
+    text-align: left;
+}
+
+/* Mots soulignés (<u>) anndan blòk yo */
+main > section:first-of-type u {
+    text-decoration: none;
+    color: #003366;
+    font-weight: 700;
+}
+
+/* Ajisteman sou ti ekran (telefòn) */
+@media (max-width: 768px) {
+    main > section:first-of-type {
+        margin: 20px 12px;
+        padding: 24px 18px;
+    }
+
+    .Image-principale {
+        height: 230px;
+    }
+
+    main > section:first-of-type h2:not(:first-of-type) {
+        font-size: 1.25rem;
+        padding: 14px 16px;
+    }
+
+    #Origines, #Ere, #Modernisation, #Identite, #Heritage,
+    #Mission, #Pillier, #Formation, #Engagement, #Vision,
+    #Haute, #Faculte, #Direction, #Services {
+        padding: 16px;
+        font-size: 0.92rem;
+    }
+}
+
+/* --- FÒMILÈ DE CONTACT MODÈN (UNIVERSITÉ ACADÉMIQUE STERLING) --- */
+
+.formulaire {
+    width: 100%;
+    max-width: 540px;
+    margin: 40px auto;
+    background-color: #ffffff;
+    padding: 34px 30px;
+    border-radius: 12px;
+    border-top: 5px solid #c5a059; /* Aksan lò akademik */
+    box-shadow: 0 10px 28px rgba(0, 51, 102, 0.12);
+    text-align: left;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.formulaire label {
+    display: block;
+    margin-top: 16px;
+    margin-bottom: 4px;
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: #003366;
+    letter-spacing: 0.2px;
+}
+
+.formulaire input,
+.formulaire select,
+.formulaire textarea {
+    width: 100%;
+    padding: 12px 14px;
+    margin-top: 4px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 8px;
+    background-color: #f8fafc;
+    color: #1e293b;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.95rem;
+    box-sizing: border-box;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+/* Efè lè moun nan klike nan yon chan pou l ekri */
+.formulaire input:focus,
+.formulaire select:focus,
+.formulaire textarea:focus {
+    outline: none;
+    background-color: #ffffff;
+    border-color: #003366;
+    box-shadow: 0 0 0 3px rgba(0, 51, 102, 0.14);
+}
+
+.formulaire textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.formulaire button {
+    width: 100%;
+    padding: 14px 20px;
+    margin-top: 24px;
+    background-color: #003366;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    box-shadow: 0 4px 12px rgba(0, 51, 102, 0.2);
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.formulaire button:hover {
+    background-color: #c5a059;
+    color: #003366;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(197, 160, 89, 0.35);
+}
+
+.formulaire button:active {
+    transform: translateY(0);
+}
+
+/* Ajisteman sou ti ekran (telefòn) */
+@media (max-width: 600px) {
+    .formulaire {
+        margin: 25px 15px;
+        padding: 24px 18px;
+    }
+}
+
+/* --- ESTIL PAJ SERVICES (FAKILTE, AKTIVITE & GRILLE TARIFAIRE) --- */
+
+.services_univ {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin: 25px 0 45px 0;
+}
+
+.service_uni {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    border-top: 4px solid #c5a059;
+    box-shadow: 0 5px 14px rgba(0, 51, 102, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.service_uni:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(0, 51, 102, 0.14);
+}
+
+.service_uni h3 {
+    color: #003366;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.service_uni p {
+    color: #444444;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+/* --- TABLO GRILLE TARIFAIRE --- */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+thead {
+    background-color: #003366;
+    color: #ffffff;
+    border-bottom: 4px solid #c5a059;
+}
+
+th, td {
+    padding: 14px 18px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 0.95rem;
+}
+
+th {
+    font-weight: 600;
+    letter-spacing: 0.4px;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f4f7fb;
+}
+
+tbody tr:hover {
+    background-color: #e8f0fa;
+}
+
+/* Ti ajisteman sou ti ekran */
+@media (max-width: 768px) {
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+
+    th, td {
+        padding: 12px 14px;
+        font-size: 0.9rem;
+    }
+}
+
+/* --- ESTIL PAJ GALRI (GALERIE & VIE SUR LE CAMPUS) --- */
+
+main > section:first-of-type {
+    max-width: 1250px;
+    margin: 35px auto 50px auto;
+    padding: 0 20px;
+}
+
+main > section:first-of-type > h1 {
+    font-family: 'Cinzel', serif;
+    color: #003366;
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+main > section:first-of-type > p {
+    text-align: center;
+    color: #4a5568;
+    max-width: 760px;
+    margin: 0 auto 35px auto;
+    line-height: 1.65;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Gri galri imaj yo */
+.galerie_univ {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 24px;
+    margin-top: 20px;
+}
+
+/* Chak kat foto */
+.galerie_uni {
+    margin: 0;
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 51, 102, 0.08);
+    border-bottom: 4px solid #c5a059;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.galerie_uni:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 26px rgba(0, 51, 102, 0.16);
+}
+
+/* Imaj anndan kat la */
+.galerie_uni img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.galerie_uni:hover img {
+    transform: scale(1.04);
+}
+
+/* Lejand anba chak foto */
+.galerie_uni figcaption {
+    padding: 14px 16px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #003366;
+    background-color: #ffffff;
+    text-align: center;
+    letter-spacing: 0.2px;
+}
+
+/* Ajisteman sou ti ekran */
+@media (max-width: 600px) {
+    main > section:first-of-type > h1 {
+        font-size: 1.55rem;
+    }
+
+    .galerie_univ {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .galerie_uni img {
+        height: 200px;
+    }
+}
+/* Footer */
+footer {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
